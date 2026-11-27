@@ -6,7 +6,7 @@ M.critical_dependencies = {
 	{ label = "unzip", commands = { "unzip" }, hint = "Required to unpack Mason packages." },
 	{ label = "tar or gtar", commands = { "tar", "gtar" }, hint = "Required to unpack Mason packages." },
 	{ label = "gzip", commands = { "gzip" }, hint = "Required to unpack Mason packages." },
-	{ label = "ripgrep", commands = { "rg" }, hint = "Required by Telescope search mappings." },
+	{ label = "ripgrep", commands = { "rg" }, hint = "Required by hidden and ignored file search mappings." },
 }
 
 M.treesitter_parsers = {
