@@ -35,7 +35,7 @@ return {
 	{
 		"neovim/nvim-lspconfig",
 		lazy = false,
-		dependencies = { "hrsh7th/cmp-nvim-lsp" },
+		dependencies = { "saghen/blink.cmp" },
 		config = function()
 			local capabilities = lsp.capabilities()
 			local enabled_servers = tooling.enabled_lsp_servers()
