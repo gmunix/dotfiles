@@ -10,6 +10,7 @@ package_catalog:
           - fzf
           - git
           - jq
+          - ketch
           - neovim
           - ripgrep
           - tmux
